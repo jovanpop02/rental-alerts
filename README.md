@@ -7,6 +7,10 @@ Telegram within minutes.
 > **Status:** in development — the backend runs on a schedule; the web interface is not published yet.
 > **Source code is private.**
 
+<img src="docs/telegram.png" alt="Example Telegram notifications" width="380">
+
+*Example notifications in the bot's real message format. The listings shown are fictional.*
+
 ## What it does
 
 - **Collects listings** from several Slovenian property portals and from e-mail alerts.
